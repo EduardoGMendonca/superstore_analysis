@@ -1,0 +1,6 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter Notebook Checkpoints (CRÍTICO para limpeza)
+.ipynb_checkpoints/
